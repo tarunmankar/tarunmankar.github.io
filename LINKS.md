@@ -42,6 +42,7 @@ A complete, centralized reference of all live links, Google Play Store app listi
 | **Gen-AI Orchestrator** | https://aiorchestrator.xyz/ | AI startup blueprints & software development roadmaps |
 | **Wings Telecom** | https://wings-telecom.com/ | Integrated telecom & solar energy solutions |
 | **MPPCHS Guide** | https://mppchs.in/ | Employee health scheme guide portal & hospital locator |
+| **Abhaya Industries** | https://abhayaindustries.in/ | Custom cattle feed manufacturer & dairy solutions (Betul, MP) |
 
 ---
 

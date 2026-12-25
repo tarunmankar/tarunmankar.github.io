@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=2E9EF7&center=true&vCenter=true&width=740&lines=I+design%2C+build%2C+deploy+%26+scale+products+with+AI;Creator+of+9%2B+Live+Web+Platforms+%26+6%2B+Play+Store+Apps;Founder+at+Tarun+Music+%E2%80%94+646%2B+Licensed+Audio+Tracks;Author+%26+Producer+of+AI-Narrated+Audiobooks;Full-Stack+Engineer+shipping+from+Idea+to+Production+Solo." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=2E9EF7&center=true&vCenter=true&width=740&lines=I+design%2C+build%2C+deploy+%26+scale+products+with+AI;Creator+of+10%2B+Live+Web+Platforms+%26+7%2B+Play+Store+Apps;Founder+at+Tarun+Music+%E2%80%94+646%2B+Licensed+Audio+Tracks;Author+%26+Producer+of+AI-Narrated+Audiobooks;Full-Stack+Engineer+shipping+from+Idea+to+Production+Solo." alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -25,7 +25,7 @@ I am an **Independent Software Developer, AI Product Builder, and Digital Creato
 Rather than treating AI as an afterthought, I use AI as an integral force multiplier across the entire development and creative lifecycle: shipping full-stack SaaS, cross-platform mobile apps, cinematic music catalogs, and published literature solo.
 
 ```txt
-🌐  Web Ecosystem     →  Creator of 9+ live platforms (News, Health, Govt Alerts, Fintech)
+🌐  Web Ecosystem     →  Creator of 10+ live platforms (News, Health, Govt Alerts, Fintech, Business)
 📱  Mobile Apps       →  Published 7+ Android utility & entertainment apps on Google Play
 🎵  Tarun Music       →  Founder & Composer — 646+ licensed cinematic & commercial tracks
 📖  Author & Narrator →  17+ published books & audiobooks on Somatic Library
@@ -71,6 +71,7 @@ Rather than treating AI as an afterthought, I use AI as an integral force multip
 | 🧭 | **Gen-AI Orchestrator** | 50+ niche AI startup blueprints and architecture roadmaps for modern builders | [Visit Site ↗](https://aiorchestrator.xyz/) |
 | 🧮 | **CalcifyHub** | Comprehensive suite of online calculation tools for finance, health, and utilities | [Visit Site ↗](https://calcifyhub.in/) |
 | 🔌 | **Wings Telecom** | Corporate digital presence for integrated telecom and solar energy infrastructure | [Visit Site ↗](https://wings-telecom.com/) |
+| 🏭 | **Abhaya Industries** | Next.js business site for a Betul-based cattle feed manufacturer & dairy solutions brand | [Visit Site ↗](https://abhayaindustries.in/) |
 
 ---
 

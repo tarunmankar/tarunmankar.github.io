@@ -188,7 +188,7 @@ header.scrolled {
 }
 
 .hero-content {
-    flex: 1;
+    flex: 1.25;
 }
 
 .greeting {
@@ -267,7 +267,7 @@ header.scrolled {
 }
 
 .hero-image {
-    flex: 1;
+    flex: 0.9;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -323,6 +323,7 @@ section {
     padding: 100px 20px;
     max-width: 1200px;
     margin: 0 auto;
+    scroll-margin-top: 95px;
 }
 
 .section-header {
@@ -389,8 +390,75 @@ section {
 /* ===== Projects Section ===== */
 .projects-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 30px;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+}
+
+@media (max-width: 768px) {
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.highlight-card i {
+    filter: drop-shadow(0 0 10px rgba(99, 102, 241, 0.5));
+}
+
+.play-banner-card {
+    grid-column: 1 / -1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 26px 34px;
+    background: linear-gradient(135deg, rgba(1, 135, 95, 0.15), rgba(99, 102, 241, 0.1));
+}
+
+.play-banner-info {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    min-width: 0;
+}
+
+.play-banner-icon {
+    font-size: 2.2rem;
+    color: #01875f;
+    margin: 0;
+    flex-shrink: 0;
+}
+
+.play-banner-info h3 {
+    font-size: 1.3rem;
+    margin-bottom: 4px;
+    color: #fff;
+}
+
+.play-banner-info p {
+    margin: 0;
+    color: var(--text-secondary);
+}
+
+.play-banner-cta {
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
+    .play-banner-card {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+        padding: 22px 20px;
+    }
+    .play-banner-info {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+    .play-banner-cta {
+        white-space: normal;
+    }
 }
 
 .project-card {
@@ -940,9 +1008,32 @@ footer p {
 
 /* ===== Android Apps Section ===== */
 .apps-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     gap: 25px;
+}
+
+.apps-grid .app-card {
+    flex: 1 1 calc(33.333% - 17px);
+    max-width: calc((100% - 50px) / 3);
+    min-width: 290px;
+}
+
+@media (max-width: 992px) {
+    .apps-grid .app-card {
+        flex: 1 1 calc(50% - 13px);
+        max-width: calc((100% - 25px) / 2);
+        min-width: 260px;
+    }
+}
+
+@media (max-width: 640px) {
+    .apps-grid .app-card {
+        flex: 1 1 100%;
+        max-width: 100%;
+        min-width: 0;
+    }
 }
 
 .app-card {
@@ -1031,7 +1122,8 @@ footer p {
 .book-cover-img {
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    object-fit: contain;
+    background: var(--bg-color);
     transition: transform 0.4s ease;
 }
 
@@ -1202,7 +1294,7 @@ footer p {
 .book-feature-card .book-cover-wrap {
     width: 100%;
     aspect-ratio: 2/3;
-    max-height: 380px;
+    max-height: none;
     margin: 0 auto 20px auto;
 }
 
@@ -1411,6 +1503,33 @@ footer p {
         flex-direction: column;
         align-items: flex-start;
     }
+    .author-profile-banner {
+        padding: 22px 18px;
+    }
+    .author-banner-info {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+    .author-banner-buttons {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        width: 100%;
+        gap: 10px;
+    }
+    .author-banner-buttons .btn {
+        justify-content: center;
+        text-align: center;
+        padding: 10px 10px;
+        font-size: 0.8rem;
+        white-space: nowrap;
+    }
+}
+
+@media (max-width: 360px) {
+    .author-banner-buttons {
+        grid-template-columns: 1fr;
+    }
 }
 
 /* ===== NEW ENHANCED UI STYLES (Modern & Impressive) ===== */
@@ -1481,6 +1600,7 @@ footer p {
     text-transform: uppercase;
     letter-spacing: 0.5px;
     margin-top: 4px;
+    white-space: nowrap;
 }
 
 .hqs-sep {
@@ -1493,18 +1613,19 @@ footer p {
 .hero-tech-stack {
     display: flex;
     flex-wrap: wrap;
-    gap: 10px;
+    gap: 8px;
     margin-top: 25px;
 }
 
 .tech-pill {
-    padding: 6px 14px;
+    padding: 6px 12px;
     border-radius: 20px;
     background: rgba(255, 255, 255, 0.04);
     border: 1px solid rgba(255, 255, 255, 0.08);
-    font-size: 0.82rem;
+    font-size: 0.8rem;
     font-weight: 600;
     color: var(--text-secondary);
+    white-space: nowrap;
     transition: var(--transition);
 }
 
@@ -1851,14 +1972,21 @@ footer p {
         justify-content: flex-start;
     }
     .hqs-num {
-        font-size: 1.15rem;
+        font-size: 1.35rem;
     }
     .hqs-label {
-        font-size: 0.65rem;
+        font-size: 0.68rem;
+        white-space: normal;
+        text-align: center;
+    }
+    .hqs-sep {
+        display: none;
     }
     .hero-quick-stats {
-        padding: 10px 14px;
-        gap: 8px;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        padding: 16px 14px;
+        gap: 16px 10px;
     }
 }
 

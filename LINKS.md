@@ -63,7 +63,8 @@ A complete, centralized reference of all live links, Google Play Store app listi
 | :--- | :--- |
 | **Amazon KDP Author Profile (US)** | https://www.amazon.com/stores/Tarun-Mankar/author/B0BTBLH2SN |
 | **Amazon KDP Author Profile (India)** | https://www.amazon.in/stores/Tarun-Mankar/author/B0BTBLH2SN |
-| **ElevenReader Author Profile** | https://elevenreader.io/authors/tarun-mankar-audiobooks/i0rp0wAezs9Jt1lGd2un |
+| **Google Play Books Author Profile** | https://play.google.com/store/books/author?id=Tarun+Mankar |
+| **ElevenReader Author Profile (22+ Books)** | https://elevenreader.io/authors/tarun-mankar-audiobooks/i0rp0wAezs9Jt1lGd2un |
 
 ### Top 3 Flagship Books (Kindle eBook, Google Play & ElevenReader)
 

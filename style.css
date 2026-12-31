@@ -577,6 +577,67 @@ section {
     color: var(--secondary-color);
 }
 
+.music-group {
+    margin-bottom: 38px;
+}
+
+.music-group:last-child {
+    margin-bottom: 0;
+}
+
+.music-group-head {
+    margin-bottom: 18px;
+}
+
+.music-group-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 14px;
+    border-radius: 30px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    margin-bottom: 8px;
+}
+
+.badge-bgm {
+    background: rgba(236, 72, 153, 0.14);
+    border: 1px solid rgba(236, 72, 153, 0.35);
+    color: #f472b6;
+}
+
+.badge-stream {
+    background: rgba(6, 182, 212, 0.14);
+    border: 1px solid rgba(6, 182, 212, 0.35);
+    color: #67e8f9;
+}
+
+.music-group-head p {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+.music-grid-2 {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+
+.music-card.tarunmusic-card:hover {
+    border-color: var(--accent-color);
+}
+
+.tarunmusic-card .music-logo {
+    color: var(--accent-color);
+}
+
+@media (max-width: 768px) {
+    .music-grid-2 {
+        grid-template-columns: 1fr;
+    }
+}
+
 /* ===== Contact Section ===== */
 .contact-box {
     text-align: center;

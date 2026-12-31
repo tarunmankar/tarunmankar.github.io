@@ -33,7 +33,7 @@ A complete, centralized reference of all live links, Google Play Store app listi
 
 | Portal | URL | Focus |
 | :--- | :--- | :--- |
-| **Tarun Music Official** | https://tarunmusic.co.in/ | Film scores, commercial sync licensing & creator audio |
+| **Tarun Music Official** | https://tarunmusic.co.in/ | 725+ AI background scores with trusted ElevenLabs commercial licensing |
 | **CalcifyHub** | https://calcifyhub.in/ | Suite of online calculation tools |
 | **AI Gyani** | https://aigyani.in/ | Educational blog on Artificial Intelligence & Machine Learning |
 | **Jordar Khabar** | https://www.jordarkhabar.in/ | Hindi news portal — breaking news, local & trending stories |
@@ -50,10 +50,10 @@ A complete, centralized reference of all live links, Google Play Store app listi
 
 | Platform | URL | Purpose |
 | :--- | :--- | :--- |
-| **Spotify** | https://open.spotify.com/artist/70FV2z16ZGCIkiThvqYJVe | Original AI artist songs & tracks |
-| **Apple Music** | https://music.apple.com/in/artist/tarun-music/1887960964 | Original AI artist songs & tracks |
+| **Spotify** | https://open.spotify.com/artist/70FV2z16ZGCIkiThvqYJVe | Original AI songs (streaming on Spotify, Apple Music & 20+ platforms) |
+| **Apple Music** | https://music.apple.com/in/artist/tarun-music/1887960964 | Original AI songs (streaming on Spotify, Apple Music & 20+ platforms) |
 | **YouTube (Tarun AI Creation)** | https://www.youtube.com/@tarun_ai11 | AI vlogs, stories & visual media channel |
-| **ElevenLabs Music** | https://elevenlabs.io/app/music/explore/creator/LfAdKsiGjPdvt8Qcs1o6 | Commercial BGM & cinematic sync licensing |
+| **ElevenLabs Music** | https://elevenlabs.io/app/music/explore/creator/LfAdKsiGjPdvt8Qcs1o6 | 725+ commercial BGM tracks with trusted ElevenLabs licensing |
 
 ---
 

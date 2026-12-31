@@ -62,7 +62,7 @@ Rather than treating AI as an afterthought, I use AI as an integral force multip
 
 | # | Platform | Focus & Impact | Live Link |
 |:--:|:--|:--|:--:|
-| 🎵 | **Tarun Music** | Commercial sync licensing & cinematic score catalog with 725+ background scores | [Visit Site ↗](https://www.tarunmusic.co.in/) |
+| 🎵 | **Tarun Music** | 725+ AI background scores with trusted ElevenLabs commercial licensing | [Visit Site ↗](https://www.tarunmusic.co.in/) |
 | 📰 | **Jordar Khabar** | Fast, high-traffic Hindi news portal for national and local breaking stories | [Visit Site ↗](https://www.jordarkhabar.in/) |
 | 🧘 | **Somatic Library** | Mind-body wellness portal offering guided somatic practices & nervous system tools | [Visit Site ↗](https://www.somatic-library.com/) |
 | 🏛️ | **Sarkari Updates** | Real-time government job notifications, admit cards & exam updates for job seekers | [Visit Site ↗](https://www.sarkaariupdates.in/) |
@@ -121,17 +121,17 @@ Rather than treating AI as an afterthought, I use AI as an integral force multip
   <img src="https://img.shields.io/badge/Licensing-Commercial%20%26%20Creator-22C55E?style=flat-square" />
 </p>
 
-As the founder and creator behind **Tarun Music**, I compose and produce commercial background scores, trailer tracks, and cinematic music for content creators, game developers, advertisers, and filmmakers worldwide.
+As the founder and creator behind **Tarun Music (`tarunmusic.co.in`)**, I produce and publish **725+ AI background scores and cinematic tracks** backed by **trusted ElevenLabs commercial licensing** — available to purchase and license for YouTube videos, ads, podcasts, brands, and filmmakers worldwide.
 
-🔗 **Explore Catalog & Commercial Licensing:** [Official Website (www.tarunmusic.co.in)](https://www.tarunmusic.co.in/) &nbsp;·&nbsp; [ElevenLabs Catalog](https://elevenlabs.io/app/music/explore/creator/LfAdKsiGjPdvt8Qcs1o6)
+🔗 **Purchase Commercial BGM Licenses:** [tarunmusic.co.in](https://www.tarunmusic.co.in/) &nbsp;·&nbsp; [ElevenLabs Verified Catalog](https://elevenlabs.io/app/music/explore/creator/LfAdKsiGjPdvt8Qcs1o6)
 
 ---
 
-## 🎧 Original AI Songs & Music Streaming
+## 🎧 Original AI Songs — Streaming on 20+ Platforms
 
-Beyond commercial scores, I also compose and release original AI-generated songs and artist albums directly on major streaming platforms:
+Separately from Tarun Music's commercial BGM catalog, my original AI-generated songs are distributed across **Spotify, Apple Music, and 20+ global music streaming platforms**:
 
-🎧 **Stream My AI Songs:** [Spotify Artist Profile](https://open.spotify.com/artist/70FV2z16ZGCIkiThvqYJVe) &nbsp;·&nbsp; [Apple Music Artist Profile](https://music.apple.com/in/artist/tarun-music/1887960964)
+🎧 **Stream My AI Songs:** [Spotify Artist Profile](https://open.spotify.com/artist/70FV2z16ZGCIkiThvqYJVe) &nbsp;·&nbsp; [Apple Music Artist Profile](https://music.apple.com/in/artist/tarun-music/1887960964) &nbsp;·&nbsp; *(+20 more streaming platforms worldwide)*
 
 ---
 

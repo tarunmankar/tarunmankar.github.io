@@ -85,6 +85,15 @@ A complete, centralized reference of all live links, Google Play Store app listi
 
 ---
 
+## 🏆 Achievements & Verified Skill Profiles
+
+| Platform | URL | Details |
+| :--- | :--- | :--- |
+| **Holopin (Hacktoberfest)** | https://www.holopin.io/@tarunmankar | Open-source Hacktoberfest contributor — swag pack & digital badges |
+| **Google Cloud Skills** | https://www.skills.google/public_profiles/1d336eba-2530-46d7-b539-4b8e40f2733b | 11 verified Google Cloud badges (GKE, Infrastructure, Ops, ACE Prep) |
+
+---
+
 ## 📄 Ad-Network Verification & Webmaster Files
 
 | File | URL | Purpose |

@@ -1673,6 +1673,133 @@ footer p {
     border: 1px solid rgba(255, 255, 255, 0.08);
 }
 
+/* ===== Achievements & Verified Skills Section ===== */
+.achievements-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 28px;
+    margin-bottom: 28px;
+}
+
+.achievement-card {
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    transition: var(--transition);
+}
+
+.achievement-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent-color);
+    box-shadow: 0 12px 32px rgba(6, 182, 212, 0.16);
+}
+
+.achievement-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 18px;
+}
+
+.achievement-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.6rem;
+    flex-shrink: 0;
+}
+
+.achievement-icon-primary {
+    background: rgba(99, 102, 241, 0.16);
+    border: 1px solid rgba(99, 102, 241, 0.35);
+    color: var(--primary-color);
+}
+
+.achievement-icon-accent {
+    background: rgba(6, 182, 212, 0.16);
+    border: 1px solid rgba(6, 182, 212, 0.35);
+    color: var(--accent-color);
+}
+
+.achievement-header h3 {
+    font-size: 1.35rem;
+    color: var(--text-primary);
+    margin: 0;
+}
+
+.achievement-desc {
+    color: var(--text-secondary);
+    font-size: 0.96rem;
+    line-height: 1.65;
+    margin-bottom: 18px;
+}
+
+.achievement-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 22px;
+}
+
+.achievement-btn {
+    margin-top: auto;
+    width: fit-content;
+    justify-content: center;
+}
+
+.holopin-board-card {
+    display: block;
+    padding: 24px 28px;
+    transition: var(--transition);
+    overflow: hidden;
+}
+
+.holopin-board-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--primary-color);
+    box-shadow: 0 12px 32px rgba(99, 102, 241, 0.2);
+}
+
+.holopin-board-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 16px;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.holopin-board-head i {
+    color: var(--accent-color);
+    margin-right: 6px;
+}
+
+.holopin-board-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 12px;
+    border: 1px solid var(--glass-border);
+}
+
+@media (max-width: 480px) {
+    .achievement-card,
+    .holopin-board-card {
+        padding: 22px 18px;
+    }
+    .achievement-btn {
+        width: 100%;
+    }
+    .achievements-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
 /* Enhanced mobile responsiveness */
 @media (max-width: 900px) {
     .stats-banner-inner {

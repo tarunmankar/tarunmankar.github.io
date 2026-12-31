@@ -158,6 +158,19 @@ G --> H[📈 SEO, ASO & Scale]
 
 ---
 
+## 🏆 Achievements & Verified Cloud Skills
+
+* 🎃 **Hacktoberfest Open-Source Contributor** — Contributed to open-source projects during Hacktoberfest and was honored with a swag pack and digital badges ([Holopin Profile ↗](https://www.holopin.io/@tarunmankar)).
+* ☁️ **Google Cloud Skills** — Earned **11 verified Google Cloud badges** across Kubernetes Engine, Infrastructure Scaling & Automation, Logging & Monitoring, Data Transformation & ACE Exam Prep ([Public Profile ↗](https://www.skills.google/public_profiles/1d336eba-2530-46d7-b539-4b8e40f2733b)).
+
+<p align="center">
+  <a href="https://www.holopin.io/@tarunmankar">
+    <img src="https://holopin.me/tarunmankar" alt="Tarun Mankar's Holopin Badge Board" />
+  </a>
+</p>
+
+---
+
 ## 📊 GitHub Analytics
 
 <p align="center">

@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://tarunmankar.github.io"><img src="https://img.shields.io/badge/🌐 Portfolio-tarunmankar.github.io-2E9EF7?style=for-the-badge" /></a>&nbsp;
+  <a href="https://tarun-mankar.web.app/"><img src="https://img.shields.io/badge/🌐 Portfolio-tarun--mankar.web.app-2E9EF7?style=for-the-badge" /></a>&nbsp;
   <a href="https://www.linkedin.com/in/tarun-mankar/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>&nbsp;
   <a href="https://www.youtube.com/@tarun_ai11"><img src="https://img.shields.io/badge/YouTube-Tarun%20AI%20Creation-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>&nbsp;
   <a href="https://play.google.com/store/apps/dev?id=5447961862962854741"><img src="https://img.shields.io/badge/Google%20Play-01875F?style=for-the-badge&logo=google-play&logoColor=white" /></a>&nbsp;
@@ -192,7 +192,7 @@ I'm open to freelance contracts, consulting, and building custom digital product
 * 📱 **Mobile Apps** (Android / Cross-Platform)
 * 🤖 **Custom AI Integrations** (Voice Agents, Content Pipelines, Automated Media)
 
-📩 **Get in Touch:** [LinkedIn](https://www.linkedin.com/in/tarun-mankar/) &nbsp;·&nbsp; [Portfolio Contact](https://tarunmankar.github.io/#contact)
+📩 **Get in Touch:** [LinkedIn](https://www.linkedin.com/in/tarun-mankar/) &nbsp;·&nbsp; [Portfolio Contact](https://tarun-mankar.web.app/#contact)
 
 ---
 
@@ -201,5 +201,5 @@ I'm open to freelance contracts, consulting, and building custom digital product
 </p>
 
 <p align="center">
-  <sub>⭐ <a href="https://tarunmankar.github.io">tarunmankar.github.io</a> — Independent Full-Stack Developer & AI Product Builder</sub>
+  <sub>⭐ <a href="https://tarun-mankar.web.app/">tarun-mankar.web.app</a> — Independent Developer &amp; Freelancer</sub>
 </p>

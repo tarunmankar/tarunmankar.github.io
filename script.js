@@ -173,9 +173,9 @@ if (scrollProgress) {
     updateProgress();
 }
 
-// Active Tab Highlight for Mobile Bottom Dock
+// Active Tab Highlight for Mobile Bottom Dock (Scroll-Spy — works for tall sections too)
 const mbnItems = Array.from(document.querySelectorAll('.mbn-item[data-section]'));
-if (mbnItems.length > 0 && 'IntersectionObserver' in window) {
+if (mbnItems.length > 0) {
     const trackedSections = mbnItems
         .map(item => document.getElementById(item.getAttribute('data-section')))
         .filter(Boolean);
@@ -186,15 +186,21 @@ if (mbnItems.length > 0 && 'IntersectionObserver' in window) {
         });
     };
 
-    const sectionObserver = new IntersectionObserver((entries) => {
-        const visible = entries
-            .filter(entry => entry.isIntersecting)
-            .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
-        if (visible.length > 0) {
-            setActiveTab(visible[0].target.id);
+    const updateActiveTab = () => {
+        const marker = window.scrollY + window.innerHeight * 0.35;
+        let current = trackedSections[0]?.id || 'home';
+        for (const section of trackedSections) {
+            if (section.offsetTop <= marker) {
+                current = section.id;
+            }
         }
-    }, { rootMargin: '-35% 0px -45% 0px', threshold: [0.1, 0.35, 0.6] });
+        if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 40) {
+            current = 'contact';
+        }
+        setActiveTab(current);
+    };
 
-    trackedSections.forEach(section => sectionObserver.observe(section));
+    window.addEventListener('scroll', updateActiveTab, { passive: true });
+    updateActiveTab();
 }
 

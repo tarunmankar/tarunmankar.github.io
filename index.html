@@ -2,7 +2,11 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#0a0a0f">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Tarun Mankar">
     <title>Tarun Mankar — Independent Developer &amp; Freelancer | Apps &amp; Web Platforms</title>
         <!-- Favicon & Touch Icons for Google Search & Browsers -->
     <link rel="icon" type="image/x-icon" href="/favicon.ico">
@@ -64,7 +68,7 @@
       "url": "https://tarun-mankar.web.app/"
     }
     </script>
-    <link rel="stylesheet" href="style.css?v=20261231c">
+    <link rel="stylesheet" href="style.css?v=20261231d">
     <!-- Google Fonts: Outfit -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -75,6 +79,9 @@
     <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
 </head>
 <body>
+    <!-- Top Scroll Progress Bar -->
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
     <!-- Background Animation Elements -->
     <div class="bg-orb orb-1"></div>
     <div class="bg-orb orb-2"></div>
@@ -1087,7 +1094,31 @@
         </div>
     </footer>
 
+    <!-- Mobile App-Style Bottom Navigation Dock -->
+    <nav class="mobile-bottom-nav" aria-label="Mobile quick navigation">
+        <a href="#home" class="mbn-item active" data-section="home">
+            <i class="fas fa-house"></i>
+            <span>Home</span>
+        </a>
+        <a href="#apps" class="mbn-item" data-section="apps">
+            <i class="fab fa-google-play"></i>
+            <span>Apps</span>
+        </a>
+        <a href="#projects" class="mbn-item" data-section="projects">
+            <i class="fas fa-globe"></i>
+            <span>Web</span>
+        </a>
+        <a href="#books" class="mbn-item" data-section="books">
+            <i class="fas fa-book-open"></i>
+            <span>Books</span>
+        </a>
+        <a href="#contact" class="mbn-item mbn-cta" data-section="contact">
+            <i class="fas fa-paper-plane"></i>
+            <span>Hire</span>
+        </a>
+    </nav>
+
     <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
-    <script src="script.js?v=20261231"></script>
+    <script src="script.js?v=20261231d"></script>
 </body>
 </html>

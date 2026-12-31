@@ -2084,6 +2084,96 @@ footer p {
     }
 }
 
+/* ===== Native Mobile App-Feel Enhancements ===== */
+a, button, .glass-panel {
+    -webkit-tap-highlight-color: transparent;
+}
+
+.scroll-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 0%;
+    height: 3px;
+    background: linear-gradient(90deg, var(--primary-color), var(--secondary-color), var(--accent-color));
+    z-index: 1200;
+    pointer-events: none;
+    transition: width 0.08s linear;
+}
+
+.mobile-bottom-nav {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .btn:active,
+    .app-card:active,
+    .project-card:active,
+    .music-card:active,
+    .social-card:active,
+    .mbn-item:active {
+        transform: scale(0.96);
+    }
+
+    .mobile-bottom-nav {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        align-items: center;
+        position: fixed;
+        bottom: calc(12px + env(safe-area-inset-bottom));
+        left: 12px;
+        right: 12px;
+        padding: 8px 6px;
+        border-radius: 24px;
+        background: rgba(10, 10, 15, 0.84);
+        backdrop-filter: blur(18px);
+        -webkit-backdrop-filter: blur(18px);
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55);
+        z-index: 1100;
+    }
+
+    .mbn-item {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 3px;
+        padding: 7px 4px;
+        border-radius: 16px;
+        color: var(--text-secondary);
+        font-size: 0.68rem;
+        font-weight: 600;
+        letter-spacing: 0.2px;
+        transition: var(--transition);
+    }
+
+    .mbn-item i {
+        font-size: 1.05rem;
+    }
+
+    .mbn-item.active {
+        color: var(--text-primary);
+        background: rgba(99, 102, 241, 0.22);
+    }
+
+    .mbn-item.active i {
+        color: var(--accent-color);
+    }
+
+    .mbn-item.mbn-cta {
+        color: var(--text-primary);
+    }
+
+    .mbn-item.mbn-cta i {
+        color: var(--secondary-color);
+    }
+
+    footer {
+        padding-bottom: calc(105px + env(safe-area-inset-bottom));
+    }
+}
+
 /* Enhanced mobile responsiveness */
 @media (max-width: 900px) {
     .stats-banner-inner {

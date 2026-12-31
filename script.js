@@ -154,3 +154,47 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     });
 });
 
+// Top Scroll Progress Bar
+const scrollProgress = document.getElementById('scroll-progress');
+if (scrollProgress) {
+    let ticking = false;
+    const updateProgress = () => {
+        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        const pct = docHeight > 0 ? Math.min(100, (window.scrollY / docHeight) * 100) : 0;
+        scrollProgress.style.width = `${pct}%`;
+        ticking = false;
+    };
+    window.addEventListener('scroll', () => {
+        if (!ticking) {
+            window.requestAnimationFrame(updateProgress);
+            ticking = true;
+        }
+    }, { passive: true });
+    updateProgress();
+}
+
+// Active Tab Highlight for Mobile Bottom Dock
+const mbnItems = Array.from(document.querySelectorAll('.mbn-item[data-section]'));
+if (mbnItems.length > 0 && 'IntersectionObserver' in window) {
+    const trackedSections = mbnItems
+        .map(item => document.getElementById(item.getAttribute('data-section')))
+        .filter(Boolean);
+
+    const setActiveTab = (id) => {
+        mbnItems.forEach(item => {
+            item.classList.toggle('active', item.getAttribute('data-section') === id);
+        });
+    };
+
+    const sectionObserver = new IntersectionObserver((entries) => {
+        const visible = entries
+            .filter(entry => entry.isIntersecting)
+            .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
+        if (visible.length > 0) {
+            setActiveTab(visible[0].target.id);
+        }
+    }, { rootMargin: '-35% 0px -45% 0px', threshold: [0.1, 0.35, 0.6] });
+
+    trackedSections.forEach(section => sectionObserver.observe(section));
+}
+

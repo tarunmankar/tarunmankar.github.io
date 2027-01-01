@@ -38,7 +38,7 @@ Rather than treating AI as an afterthought, I use AI as an integral force multip
 ## 🛠 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,html,css,nodejs,postgres,supabase,firebase,cloudflare,vercel,aws,git,github&perline=8" />
+  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,html,css,nodejs,postgres,supabase,gcp,firebase,cloudflare,vercel,netlify,aws&perline=8" />
 </p>
 
 <details>
@@ -50,7 +50,7 @@ Rather than treating AI as an afterthought, I use AI as an integral force multip
 | **Frontend** | Next.js (App Router) · React · React Native · TypeScript · JavaScript (ES6+) · Tailwind CSS · HTML5 / Modern CSS |
 | **Backend & APIs** | Node.js · Next.js Server Actions · RESTful APIs · JWT Auth · Webhooks · Serverless Functions |
 | **Databases** | PostgreSQL · Supabase · Firebase Firestore · Firebase Realtime DB · Neon DB · SQLite |
-| **Cloud & Hosting** | Vercel · Firebase Hosting · Cloudflare CDN & R2 · AWS S3 · GitHub Pages · Custom Domains & SSL |
+| **Cloud & Hosting** | Google Cloud (GCP) · Firebase Hosting · Netlify · Vercel · Cloudflare CDN & R2 · AWS S3 · GitHub Pages · Custom Domains & SSL |
 | **AI & Automation** | AntiGravity IDE · Cursor AI · ElevenLabs (Audio/Voice) · OpenAI · Claude · Google Gemini · Copilot |
 | **DevOps & CI/CD** | Git · GitHub Actions · Automated Deployments · Environment Configuration · Performance Optimization |
 

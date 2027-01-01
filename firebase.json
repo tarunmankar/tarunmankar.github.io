@@ -6,6 +6,7 @@
       "**/.*",
       "**/node_modules/**",
       "social media post/**",
+      "cv/**",
       "**/*.md"
     ]
   }
